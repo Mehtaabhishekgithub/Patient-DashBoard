@@ -2,8 +2,8 @@
 
 A modern, performant patient records management system built with **Next.js 16**, **TypeScript**, and **TailwindCSS**. Features real-time search, multi-field filtering, CSV export, and a polished pastel UI with smooth animations.
 
-**Live Demo:** [Patient Dashboard](https://patient-dashboard-beta-self.vercel.app/)
-**Repository:** [github.com/Anurag10303/patient-dashboard](https://github.com/Anurag10303/patient-dashboard)
+**Live Demo:** [Patient Dashboard](https://patient-dash-board.vercel.app/)
+**Repository:** [github.com/Mehtaabhishekgithub/patient-dashboard](https://github.com/Mehtaabhishekgithub/Patient-DashBoard/)
 
 ---
 
