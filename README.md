@@ -342,8 +342,8 @@ vercel
 ## 👤 Author
 
 **Anurag Singh**
-📧 anuragsingh22230@gmail.com
-🔗 [linkedin.com/in/anurag-singh-34526a248](https://www.linkedin.com/in/anurag-singh-34526a248/)
-🐙 [github.com/Anurag10303](https://github.com/Anurag10303)
+📧 mehtaabhishek654@gmail.com
+🔗 [linkedin](https://www.linkedin.com/in/abhishek-mehta-650293258/)
+🐙 [github.com/Mehtaabhishekgithub](https://github.com/Mehtaabhishekgithub/)
 
 ---
